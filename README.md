@@ -15,6 +15,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 ## Contents
 
 - [Gaming Platforms & Ecosystems](#gaming-platforms--ecosystems)
+- [Games & Applications](#games--applications)
 - [Blockchain Infrastructure](#blockchain-infrastructure)
 - [Game Development Frameworks](#game-development-frameworks)
 - [NFT & Asset Infrastructure](#nft--asset-infrastructure)
@@ -37,6 +38,12 @@ Blockchain networks and ecosystems focused on gaming applications.
 - [Gala Games](https://gala.com/) — Web3 gaming platform and ecosystem.
 - [Xai](https://xai.games/) — Layer-3 blockchain focused on gaming.
 - [Treasure](https://www.treasure.lol/) — Decentralized gaming ecosystem and infrastructure platform.
+
+## Games & Applications
+
+Playable blockchain games and gaming applications.
+
+- [Block Lottos](https://blocklottos.com/games) - Browser-based blockchain lottery game on Polygon and Base with wallet-signed tickets and public draw data.
 
 ## Blockchain Infrastructure
 
