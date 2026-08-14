@@ -37,6 +37,7 @@ Blockchain networks and ecosystems focused on gaming applications.
 - [Gala Games](https://gala.com/) — Web3 gaming platform and ecosystem.
 - [Xai](https://xai.games/) — Layer-3 blockchain focused on gaming.
 - [Treasure](https://www.treasure.lol/) — Decentralized gaming ecosystem and infrastructure platform.
+- [Solana Token Price Alert (n8n)](https://github.com/DeusAcc/n8n-solana-price-alert) - Free n8n workflow: alerts on Telegram when a Solana SPL token price crosses a threshold, no external database, ready in 5 minutes.
 
 ## Blockchain Infrastructure
 
