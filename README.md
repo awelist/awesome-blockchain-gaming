@@ -4,6 +4,14 @@
 
 [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
+> A curated list of blockchain gaming platforms, infrastructure, tools, protocols, marketplaces, studios, and learning resources.
+
+Blockchain gaming combines video games with decentralized technologies such as digital assets, NFTs, smart contracts, decentralized marketplaces, and player-owned economies. While approaches vary across ecosystems, blockchain gaming continues to explore new models for ownership, interoperability, governance, and in-game economies.
+
+This list is intended for game developers, blockchain developers, researchers, investors, studios, creators, and players interested in Web3 gaming technologies.
+
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+
 ## Table of Contents
 
 - [Gaming Platforms & Ecosystems](#gaming-platforms-ecosystems)
@@ -18,14 +26,6 @@
 - [Related Awesome Lists](#related-awesome-lists)
 - [Contribute](#contribute)
 - [License](#license)
-
-> A curated list of blockchain gaming platforms, infrastructure, tools, protocols, marketplaces, studios, and learning resources.
-
-Blockchain gaming combines video games with decentralized technologies such as digital assets, NFTs, smart contracts, decentralized marketplaces, and player-owned economies. While approaches vary across ecosystems, blockchain gaming continues to explore new models for ownership, interoperability, governance, and in-game economies.
-
-This list is intended for game developers, blockchain developers, researchers, investors, studios, creators, and players interested in Web3 gaming technologies.
-
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
 
 ## Gaming Platforms & Ecosystems
 
