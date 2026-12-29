@@ -1,8 +1,23 @@
-# Awesome Blockchain Gaming [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
+# Awesome Blockchain Gaming
 
-[![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support)
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome)
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+## Table of Contents
+
+- [Gaming Platforms & Ecosystems](#gaming-platforms-ecosystems)
+- [Blockchain Infrastructure](#blockchain-infrastructure)
+- [Game Development Frameworks](#game-development-frameworks)
+- [NFT & Asset Infrastructure](#nft-asset-infrastructure)
+- [Marketplaces](#marketplaces)
+- [Studios & Publishers](#studios-publishers)
+- [Gaming DAOs & Communities](#gaming-daos-communities)
+- [Analytics & Data Platforms](#analytics-data-platforms)
+- [Learning Resources](#learning-resources)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 > A curated list of blockchain gaming platforms, infrastructure, tools, protocols, marketplaces, studios, and learning resources.
 
@@ -11,19 +26,6 @@ Blockchain gaming combines video games with decentralized technologies such as d
 This list is intended for game developers, blockchain developers, researchers, investors, studios, creators, and players interested in Web3 gaming technologies.
 
 _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
-
-## Contents
-
-- [Gaming Platforms & Ecosystems](#gaming-platforms--ecosystems)
-- [Blockchain Infrastructure](#blockchain-infrastructure)
-- [Game Development Frameworks](#game-development-frameworks)
-- [NFT & Asset Infrastructure](#nft--asset-infrastructure)
-- [Marketplaces](#marketplaces)
-- [Studios & Publishers](#studios--publishers)
-- [Gaming DAOs & Communities](#gaming-daos--communities)
-- [Analytics & Data Platforms](#analytics--data-platforms)
-- [Learning Resources](#learning-resources)
-- [Related Awesome Lists](#related-awesome-lists)
 
 ## Gaming Platforms & Ecosystems
 
@@ -148,4 +150,4 @@ Pull requests that do not adhere to the contribution guidelines may be closed.
 
 ## License
 
-[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
+[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
