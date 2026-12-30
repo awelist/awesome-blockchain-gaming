@@ -2,7 +2,7 @@
 
 
 
-[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
 > A curated list of blockchain gaming platforms, infrastructure, tools, protocols, marketplaces, studios, and learning resources.
 
@@ -10,7 +10,7 @@ Blockchain gaming combines video games with decentralized technologies such as d
 
 This list is intended for game developers, blockchain developers, researchers, investors, studios, creators, and players interested in Web3 gaming technologies.
 
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
 ## Table of Contents
 
@@ -131,16 +131,16 @@ Documentation, guides, research, and educational resources for blockchain gaming
 
 ## Related Awesome Lists
 
-- [Awesome Blockchain](https://github.com/brandonhimpfen/awesome-blockchain) — Platforms, protocols, tools, frameworks, and learning resources for blockchain technology.
-- [Awesome Web3](https://github.com/brandonhimpfen/awesome-web3) — Platforms, protocols, tools, and learning resources for Web3.
-- [Awesome Smart Contracts](https://github.com/brandonhimpfen/awesome-smart-contracts) — Libraries, tools, and frameworks for developing and auditing smart contracts.
-- [Awesome NFT Development](https://github.com/brandonhimpfen/awesome-nft-development) — Tools, frameworks, standards, tutorials, and platforms for developing NFTs.
-- [Awesome Ethereum](https://github.com/brandonhimpfen/awesome-ethereum) — Resources, tools, and development frameworks for Ethereum.
-- [Awesome Cryptocurrency](https://github.com/brandonhimpfen/awesome-cryptocurrency) — General cryptocurrency resources and tools.
-- [Awesome Crypto Wallets](https://github.com/brandonhimpfen/awesome-crypto-wallets) — Cryptocurrency wallets and related infrastructure.
-- [Awesome Tokenomics](https://github.com/brandonhimpfen/awesome-tokenomics) — Tools, frameworks, models, and resources for tokenomics.
-- [Awesome Game Engines](https://github.com/brandonhimpfen/awesome-game-engines) — Game engines, frameworks, tools, and resources for game development.
-- [Awesome Web3 Development](https://github.com/brandonhimpfen/awesome-web3-development) — Tools, frameworks, and resources for building decentralized applications.
+- [Awesome Blockchain](https://github.com/awelist/awesome-blockchain) — Platforms, protocols, tools, frameworks, and learning resources for blockchain technology.
+- [Awesome Web3](https://github.com/awelist/awesome-web3) — Platforms, protocols, tools, and learning resources for Web3.
+- [Awesome Smart Contracts](https://github.com/awelist/awesome-smart-contracts) — Libraries, tools, and frameworks for developing and auditing smart contracts.
+- [Awesome NFT Development](https://github.com/awelist/awesome-nft-development) — Tools, frameworks, standards, tutorials, and platforms for developing NFTs.
+- [Awesome Ethereum](https://github.com/awelist/awesome-ethereum) — Resources, tools, and development frameworks for Ethereum.
+- [Awesome Cryptocurrency](https://github.com/awelist/awesome-cryptocurrency) — General cryptocurrency resources and tools.
+- [Awesome Crypto Wallets](https://github.com/awelist/awesome-crypto-wallets) — Cryptocurrency wallets and related infrastructure.
+- [Awesome Tokenomics](https://github.com/awelist/awesome-tokenomics) — Tools, frameworks, models, and resources for tokenomics.
+- [Awesome Game Engines](https://github.com/awelist/awesome-game-engines) — Game engines, frameworks, tools, and resources for game development.
+- [Awesome Web3 Development](https://github.com/awelist/awesome-web3-development) — Tools, frameworks, and resources for building decentralized applications.
 
 ## Contribute
 
